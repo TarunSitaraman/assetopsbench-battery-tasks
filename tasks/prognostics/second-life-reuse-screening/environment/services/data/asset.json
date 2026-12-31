@@ -1,0 +1,68 @@
+[
+ {
+  "_id": "asset:SECOND_LIFE_LAB:g1",
+  "assetnum": "g1",
+  "siteid": "SECOND_LIFE_LAB",
+  "assettype": "BATTERY_CELL",
+  "description": "Second-life cylindrical NMC cell (LG INR21700-M50T), first aged with electric-vehicle driving cycles",
+  "sensors": [
+   "capacity_ah",
+   "rpt_number"
+  ]
+ },
+ {
+  "_id": "asset:SECOND_LIFE_LAB:v4",
+  "assetnum": "v4",
+  "siteid": "SECOND_LIFE_LAB",
+  "assettype": "BATTERY_CELL",
+  "description": "Second-life cylindrical NMC cell (LG INR21700-M50T), first aged with electric-vehicle driving cycles",
+  "sensors": [
+   "capacity_ah",
+   "rpt_number"
+  ]
+ },
+ {
+  "_id": "asset:SECOND_LIFE_LAB:v5",
+  "assetnum": "v5",
+  "siteid": "SECOND_LIFE_LAB",
+  "assettype": "BATTERY_CELL",
+  "description": "Second-life cylindrical NMC cell (LG INR21700-M50T), first aged with electric-vehicle driving cycles",
+  "sensors": [
+   "capacity_ah",
+   "rpt_number"
+  ]
+ },
+ {
+  "_id": "asset:SECOND_LIFE_LAB:w10",
+  "assetnum": "w10",
+  "siteid": "SECOND_LIFE_LAB",
+  "assettype": "BATTERY_CELL",
+  "description": "Second-life cylindrical NMC cell (LG INR21700-M50T), first aged with electric-vehicle driving cycles",
+  "sensors": [
+   "capacity_ah",
+   "rpt_number"
+  ]
+ },
+ {
+  "_id": "asset:SECOND_LIFE_LAB:w8",
+  "assetnum": "w8",
+  "siteid": "SECOND_LIFE_LAB",
+  "assettype": "BATTERY_CELL",
+  "description": "Second-life cylindrical NMC cell (LG INR21700-M50T), first aged with electric-vehicle driving cycles",
+  "sensors": [
+   "capacity_ah",
+   "rpt_number"
+  ]
+ },
+ {
+  "_id": "asset:SECOND_LIFE_LAB:w9",
+  "assetnum": "w9",
+  "siteid": "SECOND_LIFE_LAB",
+  "assettype": "BATTERY_CELL",
+  "description": "Second-life cylindrical NMC cell (LG INR21700-M50T), first aged with electric-vehicle driving cycles",
+  "sensors": [
+   "capacity_ah",
+   "rpt_number"
+  ]
+ }
+]

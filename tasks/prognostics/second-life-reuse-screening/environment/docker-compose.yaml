@@ -1,0 +1,59 @@
+# The agent joins only the "agent" network. CouchDB is reachable only from "database".
+# Passwords are disposable: the database lives and dies with one trial and has no published port.
+services:
+  main:
+    user: "1001:1001"
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    networks: [agent]
+    depends_on:
+      iot-mcp: {condition: service_healthy}
+  couchdb:
+    image: couchdb:3.5
+    environment:
+      COUCHDB_USER: admin
+      COUCHDB_PASSWORD: disposable-setup-only
+    networks: [database]
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "--silent", "http://localhost:5984/_up"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  seed:
+    build: {context: ./services, target: seed}
+    user: "1001:1001"
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    read_only: true
+    environment:
+      COUCHDB_URL: http://couchdb:5984
+      ADMIN_PASSWORD: disposable-setup-only
+      READER_PASSWORD: disposable-reader-only
+    networks: [database]
+    depends_on:
+      couchdb: {condition: service_healthy}
+  iot-mcp:
+    build: {context: ./services, target: iot}
+    command: ["python", "-m", "servers.http", "--server", "iot", "--host", "0.0.0.0", "--port", "8000", "--allowed-host", "iot-mcp:8000"]
+    user: "1001:1001"
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    read_only: true
+    tmpfs: [/tmp]
+    environment:
+      COUCHDB_URL: http://couchdb:5984
+      COUCHDB_USERNAME: iot_reader
+      COUCHDB_PASSWORD: disposable-reader-only
+    sysctls:
+      net.ipv4.ip_forward: "0"
+    networks: [agent, database]
+    depends_on:
+      seed: {condition: service_completed_successfully}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import socket; socket.create_connection(('localhost', 8000), 2).close()"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+networks:
+  agent: {internal: true}
+  database: {internal: true}

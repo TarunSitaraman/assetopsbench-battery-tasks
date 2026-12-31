@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "iot": {
+      "type": "streamable-http",
+      "url": "http://iot-mcp:8000/mcp"
+    }
+  }
+}

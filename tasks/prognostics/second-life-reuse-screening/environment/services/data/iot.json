@@ -1,0 +1,709 @@
+[
+ {
+  "_id": "iot:g1:2022-11-14",
+  "asset_id": "g1",
+  "timestamp": "2022-11-14T00:00:00",
+  "rpt_number": 1,
+  "capacity_ah": 4.58842277526855
+ },
+ {
+  "_id": "iot:g1:2022-12-16",
+  "asset_id": "g1",
+  "timestamp": "2022-12-16T00:00:00",
+  "rpt_number": 2,
+  "capacity_ah": 4.57675933837891
+ },
+ {
+  "_id": "iot:g1:2023-01-16",
+  "asset_id": "g1",
+  "timestamp": "2023-01-16T00:00:00",
+  "rpt_number": 3,
+  "capacity_ah": 4.57794141769409
+ },
+ {
+  "_id": "iot:g1:2023-02-28",
+  "asset_id": "g1",
+  "timestamp": "2023-02-28T00:00:00",
+  "rpt_number": 4,
+  "capacity_ah": 4.56480693817139
+ },
+ {
+  "_id": "iot:g1:2023-03-22",
+  "asset_id": "g1",
+  "timestamp": "2023-03-22T00:00:00",
+  "rpt_number": 5,
+  "capacity_ah": 4.54949808120728
+ },
+ {
+  "_id": "iot:g1:2023-04-21",
+  "asset_id": "g1",
+  "timestamp": "2023-04-21T00:00:00",
+  "rpt_number": 6,
+  "capacity_ah": 4.53862333297729
+ },
+ {
+  "_id": "iot:g1:2023-05-18",
+  "asset_id": "g1",
+  "timestamp": "2023-05-18T00:00:00",
+  "rpt_number": 7,
+  "capacity_ah": 4.52327680587769
+ },
+ {
+  "_id": "iot:g1:2023-06-16",
+  "asset_id": "g1",
+  "timestamp": "2023-06-16T00:00:00",
+  "rpt_number": 8,
+  "capacity_ah": 4.51680183410645
+ },
+ {
+  "_id": "iot:g1:2023-08-14",
+  "asset_id": "g1",
+  "timestamp": "2023-08-14T00:00:00",
+  "rpt_number": 9,
+  "capacity_ah": 4.50140428543091
+ },
+ {
+  "_id": "iot:g1:2023-09-14",
+  "asset_id": "g1",
+  "timestamp": "2023-09-14T00:00:00",
+  "rpt_number": 10,
+  "capacity_ah": 4.49716138839722
+ },
+ {
+  "_id": "iot:g1:2023-10-30",
+  "asset_id": "g1",
+  "timestamp": "2023-10-30T00:00:00",
+  "rpt_number": 11,
+  "capacity_ah": 4.47767972946167
+ },
+ {
+  "_id": "iot:g1:2023-11-28",
+  "asset_id": "g1",
+  "timestamp": "2023-11-28T00:00:00",
+  "rpt_number": 12,
+  "capacity_ah": 4.47392797470093
+ },
+ {
+  "_id": "iot:g1:2024-01-08",
+  "asset_id": "g1",
+  "timestamp": "2024-01-08T00:00:00",
+  "rpt_number": 13,
+  "capacity_ah": 4.46492147445679
+ },
+ {
+  "_id": "iot:g1:2024-02-03",
+  "asset_id": "g1",
+  "timestamp": "2024-02-03T00:00:00",
+  "rpt_number": 14,
+  "capacity_ah": 4.45641708374023
+ },
+ {
+  "_id": "iot:g1:2024-04-09",
+  "asset_id": "g1",
+  "timestamp": "2024-04-09T00:00:00",
+  "rpt_number": 15,
+  "capacity_ah": 4.45068216323853
+ },
+ {
+  "_id": "iot:g1:2024-08-01",
+  "asset_id": "g1",
+  "timestamp": "2024-08-01T00:00:00",
+  "rpt_number": 16,
+  "capacity_ah": 4.47613382339478
+ },
+ {
+  "_id": "iot:g1:2024-11-08",
+  "asset_id": "g1",
+  "timestamp": "2024-11-08T00:00:00",
+  "rpt_number": 17,
+  "capacity_ah": 4.44267702102661
+ },
+ {
+  "_id": "iot:v4:2022-11-14",
+  "asset_id": "v4",
+  "timestamp": "2022-11-14T00:00:00",
+  "rpt_number": 1,
+  "capacity_ah": 4.55840921401978
+ },
+ {
+  "_id": "iot:v4:2022-12-16",
+  "asset_id": "v4",
+  "timestamp": "2022-12-16T00:00:00",
+  "rpt_number": 2,
+  "capacity_ah": 4.55290937423706
+ },
+ {
+  "_id": "iot:v4:2023-01-16",
+  "asset_id": "v4",
+  "timestamp": "2023-01-16T00:00:00",
+  "rpt_number": 3,
+  "capacity_ah": 4.55023145675659
+ },
+ {
+  "_id": "iot:v4:2023-02-28",
+  "asset_id": "v4",
+  "timestamp": "2023-02-28T00:00:00",
+  "rpt_number": 4,
+  "capacity_ah": 4.5462474822998
+ },
+ {
+  "_id": "iot:v4:2023-03-22",
+  "asset_id": "v4",
+  "timestamp": "2023-03-22T00:00:00",
+  "rpt_number": 5,
+  "capacity_ah": 4.52975082397461
+ },
+ {
+  "_id": "iot:v4:2023-04-21",
+  "asset_id": "v4",
+  "timestamp": "2023-04-21T00:00:00",
+  "rpt_number": 6,
+  "capacity_ah": 4.52517032623291
+ },
+ {
+  "_id": "iot:v4:2023-05-18",
+  "asset_id": "v4",
+  "timestamp": "2023-05-18T00:00:00",
+  "rpt_number": 7,
+  "capacity_ah": 4.51145315170288
+ },
+ {
+  "_id": "iot:v4:2023-06-16",
+  "asset_id": "v4",
+  "timestamp": "2023-06-16T00:00:00",
+  "rpt_number": 8,
+  "capacity_ah": 4.50616502761841
+ },
+ {
+  "_id": "iot:v4:2023-08-14",
+  "asset_id": "v4",
+  "timestamp": "2023-08-14T00:00:00",
+  "rpt_number": 9,
+  "capacity_ah": 4.48624324798584
+ },
+ {
+  "_id": "iot:v4:2023-09-14",
+  "asset_id": "v4",
+  "timestamp": "2023-09-14T00:00:00",
+  "rpt_number": 10,
+  "capacity_ah": 4.48465394973755
+ },
+ {
+  "_id": "iot:v4:2023-10-30",
+  "asset_id": "v4",
+  "timestamp": "2023-10-30T00:00:00",
+  "rpt_number": 11,
+  "capacity_ah": 4.4634256362915
+ },
+ {
+  "_id": "iot:v4:2023-11-28",
+  "asset_id": "v4",
+  "timestamp": "2023-11-28T00:00:00",
+  "rpt_number": 12,
+  "capacity_ah": 4.46362447738647
+ },
+ {
+  "_id": "iot:v4:2024-01-08",
+  "asset_id": "v4",
+  "timestamp": "2024-01-08T00:00:00",
+  "rpt_number": 13,
+  "capacity_ah": 4.45230627059937
+ },
+ {
+  "_id": "iot:v4:2024-02-03",
+  "asset_id": "v4",
+  "timestamp": "2024-02-03T00:00:00",
+  "rpt_number": 14,
+  "capacity_ah": 4.44763565063477
+ },
+ {
+  "_id": "iot:v4:2024-04-09",
+  "asset_id": "v4",
+  "timestamp": "2024-04-09T00:00:00",
+  "rpt_number": 15,
+  "capacity_ah": 4.43637895584106
+ },
+ {
+  "_id": "iot:v4:2024-08-01",
+  "asset_id": "v4",
+  "timestamp": "2024-08-01T00:00:00",
+  "rpt_number": 16,
+  "capacity_ah": 4.43612957000732
+ },
+ {
+  "_id": "iot:v4:2024-11-30",
+  "asset_id": "v4",
+  "timestamp": "2024-11-30T00:00:00",
+  "rpt_number": 17,
+  "capacity_ah": 4.3904447555542
+ },
+ {
+  "_id": "iot:v5:2022-11-14",
+  "asset_id": "v5",
+  "timestamp": "2022-11-14T00:00:00",
+  "rpt_number": 1,
+  "capacity_ah": 4.67888450622559
+ },
+ {
+  "_id": "iot:v5:2022-12-16",
+  "asset_id": "v5",
+  "timestamp": "2022-12-16T00:00:00",
+  "rpt_number": 2,
+  "capacity_ah": 4.65298843383789
+ },
+ {
+  "_id": "iot:v5:2023-01-16",
+  "asset_id": "v5",
+  "timestamp": "2023-01-16T00:00:00",
+  "rpt_number": 3,
+  "capacity_ah": 4.64690637588501
+ },
+ {
+  "_id": "iot:v5:2023-02-28",
+  "asset_id": "v5",
+  "timestamp": "2023-02-28T00:00:00",
+  "rpt_number": 4,
+  "capacity_ah": 4.63155746459961
+ },
+ {
+  "_id": "iot:v5:2023-03-22",
+  "asset_id": "v5",
+  "timestamp": "2023-03-22T00:00:00",
+  "rpt_number": 5,
+  "capacity_ah": 4.61282920837402
+ },
+ {
+  "_id": "iot:v5:2023-04-21",
+  "asset_id": "v5",
+  "timestamp": "2023-04-21T00:00:00",
+  "rpt_number": 6,
+  "capacity_ah": 4.59701728820801
+ },
+ {
+  "_id": "iot:v5:2023-05-18",
+  "asset_id": "v5",
+  "timestamp": "2023-05-18T00:00:00",
+  "rpt_number": 7,
+  "capacity_ah": 4.57806777954102
+ },
+ {
+  "_id": "iot:v5:2023-06-16",
+  "asset_id": "v5",
+  "timestamp": "2023-06-16T00:00:00",
+  "rpt_number": 8,
+  "capacity_ah": 4.56740665435791
+ },
+ {
+  "_id": "iot:v5:2023-08-14",
+  "asset_id": "v5",
+  "timestamp": "2023-08-14T00:00:00",
+  "rpt_number": 9,
+  "capacity_ah": 4.55067205429077
+ },
+ {
+  "_id": "iot:v5:2023-09-14",
+  "asset_id": "v5",
+  "timestamp": "2023-09-14T00:00:00",
+  "rpt_number": 10,
+  "capacity_ah": 4.54440593719482
+ },
+ {
+  "_id": "iot:v5:2023-10-30",
+  "asset_id": "v5",
+  "timestamp": "2023-10-30T00:00:00",
+  "rpt_number": 11,
+  "capacity_ah": 4.52159833908081
+ },
+ {
+  "_id": "iot:v5:2023-11-28",
+  "asset_id": "v5",
+  "timestamp": "2023-11-28T00:00:00",
+  "rpt_number": 12,
+  "capacity_ah": 4.51613569259644
+ },
+ {
+  "_id": "iot:v5:2024-01-08",
+  "asset_id": "v5",
+  "timestamp": "2024-01-08T00:00:00",
+  "rpt_number": 13,
+  "capacity_ah": 4.50642347335815
+ },
+ {
+  "_id": "iot:v5:2024-02-03",
+  "asset_id": "v5",
+  "timestamp": "2024-02-03T00:00:00",
+  "rpt_number": 14,
+  "capacity_ah": 4.49615955352783
+ },
+ {
+  "_id": "iot:v5:2024-04-09",
+  "asset_id": "v5",
+  "timestamp": "2024-04-09T00:00:00",
+  "rpt_number": 15,
+  "capacity_ah": 4.4885516166687
+ },
+ {
+  "_id": "iot:v5:2024-08-01",
+  "asset_id": "v5",
+  "timestamp": "2024-08-01T00:00:00",
+  "rpt_number": 16,
+  "capacity_ah": 4.51626205444336
+ },
+ {
+  "_id": "iot:v5:2024-11-08",
+  "asset_id": "v5",
+  "timestamp": "2024-11-08T00:00:00",
+  "rpt_number": 17,
+  "capacity_ah": 4.4793643951416
+ },
+ {
+  "_id": "iot:w10:2022-11-14",
+  "asset_id": "w10",
+  "timestamp": "2022-11-14T00:00:00",
+  "rpt_number": 1,
+  "capacity_ah": 4.43834257125854
+ },
+ {
+  "_id": "iot:w10:2022-12-16",
+  "asset_id": "w10",
+  "timestamp": "2022-12-16T00:00:00",
+  "rpt_number": 2,
+  "capacity_ah": 4.43442678451538
+ },
+ {
+  "_id": "iot:w10:2023-01-16",
+  "asset_id": "w10",
+  "timestamp": "2023-01-16T00:00:00",
+  "rpt_number": 3,
+  "capacity_ah": 4.4309868812561
+ },
+ {
+  "_id": "iot:w10:2023-02-28",
+  "asset_id": "w10",
+  "timestamp": "2023-02-28T00:00:00",
+  "rpt_number": 4,
+  "capacity_ah": 4.42665863037109
+ },
+ {
+  "_id": "iot:w10:2023-03-22",
+  "asset_id": "w10",
+  "timestamp": "2023-03-22T00:00:00",
+  "rpt_number": 5,
+  "capacity_ah": 4.40932941436768
+ },
+ {
+  "_id": "iot:w10:2023-04-21",
+  "asset_id": "w10",
+  "timestamp": "2023-04-21T00:00:00",
+  "rpt_number": 6,
+  "capacity_ah": 4.40620994567871
+ },
+ {
+  "_id": "iot:w10:2023-05-18",
+  "asset_id": "w10",
+  "timestamp": "2023-05-18T00:00:00",
+  "rpt_number": 7,
+  "capacity_ah": 4.39178705215454
+ },
+ {
+  "_id": "iot:w10:2023-06-16",
+  "asset_id": "w10",
+  "timestamp": "2023-06-16T00:00:00",
+  "rpt_number": 8,
+  "capacity_ah": 4.38836145401001
+ },
+ {
+  "_id": "iot:w10:2023-08-14",
+  "asset_id": "w10",
+  "timestamp": "2023-08-14T00:00:00",
+  "rpt_number": 9,
+  "capacity_ah": 4.36824512481689
+ },
+ {
+  "_id": "iot:w10:2023-09-14",
+  "asset_id": "w10",
+  "timestamp": "2023-09-14T00:00:00",
+  "rpt_number": 10,
+  "capacity_ah": 4.36783599853516
+ },
+ {
+  "_id": "iot:w10:2023-10-30",
+  "asset_id": "w10",
+  "timestamp": "2023-10-30T00:00:00",
+  "rpt_number": 11,
+  "capacity_ah": 4.34599351882935
+ },
+ {
+  "_id": "iot:w10:2023-11-28",
+  "asset_id": "w10",
+  "timestamp": "2023-11-28T00:00:00",
+  "rpt_number": 12,
+  "capacity_ah": 4.34610319137573
+ },
+ {
+  "_id": "iot:w10:2024-01-08",
+  "asset_id": "w10",
+  "timestamp": "2024-01-08T00:00:00",
+  "rpt_number": 13,
+  "capacity_ah": 4.33328199386597
+ },
+ {
+  "_id": "iot:w10:2024-02-03",
+  "asset_id": "w10",
+  "timestamp": "2024-02-03T00:00:00",
+  "rpt_number": 14,
+  "capacity_ah": 4.32367658615112
+ },
+ {
+  "_id": "iot:w10:2024-04-09",
+  "asset_id": "w10",
+  "timestamp": "2024-04-09T00:00:00",
+  "rpt_number": 15,
+  "capacity_ah": 4.31850385665894
+ },
+ {
+  "_id": "iot:w10:2024-08-01",
+  "asset_id": "w10",
+  "timestamp": "2024-08-01T00:00:00",
+  "rpt_number": 16,
+  "capacity_ah": 4.32101917266846
+ },
+ {
+  "_id": "iot:w10:2024-11-30",
+  "asset_id": "w10",
+  "timestamp": "2024-11-30T00:00:00",
+  "rpt_number": 17,
+  "capacity_ah": 4.27435636520386
+ },
+ {
+  "_id": "iot:w8:2022-11-14",
+  "asset_id": "w8",
+  "timestamp": "2022-11-14T00:00:00",
+  "rpt_number": 1,
+  "capacity_ah": 4.42225360870361
+ },
+ {
+  "_id": "iot:w8:2022-12-16",
+  "asset_id": "w8",
+  "timestamp": "2022-12-16T00:00:00",
+  "rpt_number": 2,
+  "capacity_ah": 4.41744422912598
+ },
+ {
+  "_id": "iot:w8:2023-01-16",
+  "asset_id": "w8",
+  "timestamp": "2023-01-16T00:00:00",
+  "rpt_number": 3,
+  "capacity_ah": 4.42020511627197
+ },
+ {
+  "_id": "iot:w8:2023-02-28",
+  "asset_id": "w8",
+  "timestamp": "2023-02-28T00:00:00",
+  "rpt_number": 4,
+  "capacity_ah": 4.41117286682129
+ },
+ {
+  "_id": "iot:w8:2023-03-22",
+  "asset_id": "w8",
+  "timestamp": "2023-03-22T00:00:00",
+  "rpt_number": 5,
+  "capacity_ah": 4.39819955825806
+ },
+ {
+  "_id": "iot:w8:2023-04-21",
+  "asset_id": "w8",
+  "timestamp": "2023-04-21T00:00:00",
+  "rpt_number": 6,
+  "capacity_ah": 4.38618516921997
+ },
+ {
+  "_id": "iot:w8:2023-05-18",
+  "asset_id": "w8",
+  "timestamp": "2023-05-18T00:00:00",
+  "rpt_number": 7,
+  "capacity_ah": 4.37280082702637
+ },
+ {
+  "_id": "iot:w8:2023-06-16",
+  "asset_id": "w8",
+  "timestamp": "2023-06-16T00:00:00",
+  "rpt_number": 8,
+  "capacity_ah": 4.36430406570435
+ },
+ {
+  "_id": "iot:w8:2023-08-14",
+  "asset_id": "w8",
+  "timestamp": "2023-08-14T00:00:00",
+  "rpt_number": 9,
+  "capacity_ah": 4.35371732711792
+ },
+ {
+  "_id": "iot:w8:2023-09-14",
+  "asset_id": "w8",
+  "timestamp": "2023-09-14T00:00:00",
+  "rpt_number": 10,
+  "capacity_ah": 4.34943294525146
+ },
+ {
+  "_id": "iot:w8:2023-10-30",
+  "asset_id": "w8",
+  "timestamp": "2023-10-30T00:00:00",
+  "rpt_number": 11,
+  "capacity_ah": 4.33067560195923
+ },
+ {
+  "_id": "iot:w8:2023-11-28",
+  "asset_id": "w8",
+  "timestamp": "2023-11-28T00:00:00",
+  "rpt_number": 12,
+  "capacity_ah": 4.32649898529053
+ },
+ {
+  "_id": "iot:w8:2024-01-08",
+  "asset_id": "w8",
+  "timestamp": "2024-01-08T00:00:00",
+  "rpt_number": 13,
+  "capacity_ah": 4.31960678100586
+ },
+ {
+  "_id": "iot:w8:2024-02-03",
+  "asset_id": "w8",
+  "timestamp": "2024-02-03T00:00:00",
+  "rpt_number": 14,
+  "capacity_ah": 4.30902242660522
+ },
+ {
+  "_id": "iot:w8:2024-04-09",
+  "asset_id": "w8",
+  "timestamp": "2024-04-09T00:00:00",
+  "rpt_number": 15,
+  "capacity_ah": 4.30778932571411
+ },
+ {
+  "_id": "iot:w8:2024-08-01",
+  "asset_id": "w8",
+  "timestamp": "2024-08-01T00:00:00",
+  "rpt_number": 16,
+  "capacity_ah": 4.34257030487061
+ },
+ {
+  "_id": "iot:w8:2024-11-08",
+  "asset_id": "w8",
+  "timestamp": "2024-11-08T00:00:00",
+  "rpt_number": 17,
+  "capacity_ah": 4.30150365829468
+ },
+ {
+  "_id": "iot:w9:2022-11-14",
+  "asset_id": "w9",
+  "timestamp": "2022-11-14T00:00:00",
+  "rpt_number": 1,
+  "capacity_ah": 4.4433274269104
+ },
+ {
+  "_id": "iot:w9:2022-12-16",
+  "asset_id": "w9",
+  "timestamp": "2022-12-16T00:00:00",
+  "rpt_number": 2,
+  "capacity_ah": 4.44013071060181
+ },
+ {
+  "_id": "iot:w9:2023-01-16",
+  "asset_id": "w9",
+  "timestamp": "2023-01-16T00:00:00",
+  "rpt_number": 3,
+  "capacity_ah": 4.43814182281494
+ },
+ {
+  "_id": "iot:w9:2023-02-28",
+  "asset_id": "w9",
+  "timestamp": "2023-02-28T00:00:00",
+  "rpt_number": 4,
+  "capacity_ah": 4.43416833877563
+ },
+ {
+  "_id": "iot:w9:2023-03-22",
+  "asset_id": "w9",
+  "timestamp": "2023-03-22T00:00:00",
+  "rpt_number": 5,
+  "capacity_ah": 4.41881942749023
+ },
+ {
+  "_id": "iot:w9:2023-04-21",
+  "asset_id": "w9",
+  "timestamp": "2023-04-21T00:00:00",
+  "rpt_number": 6,
+  "capacity_ah": 4.41454410552979
+ },
+ {
+  "_id": "iot:w9:2023-05-18",
+  "asset_id": "w9",
+  "timestamp": "2023-05-18T00:00:00",
+  "rpt_number": 7,
+  "capacity_ah": 4.40069723129272
+ },
+ {
+  "_id": "iot:w9:2023-06-16",
+  "asset_id": "w9",
+  "timestamp": "2023-06-16T00:00:00",
+  "rpt_number": 8,
+  "capacity_ah": 4.39601469039917
+ },
+ {
+  "_id": "iot:w9:2023-08-14",
+  "asset_id": "w9",
+  "timestamp": "2023-08-14T00:00:00",
+  "rpt_number": 9,
+  "capacity_ah": 4.37763786315918
+ },
+ {
+  "_id": "iot:w9:2023-09-14",
+  "asset_id": "w9",
+  "timestamp": "2023-09-14T00:00:00",
+  "rpt_number": 10,
+  "capacity_ah": 4.37618494033813
+ },
+ {
+  "_id": "iot:w9:2023-10-30",
+  "asset_id": "w9",
+  "timestamp": "2023-10-30T00:00:00",
+  "rpt_number": 11,
+  "capacity_ah": 4.3556547164917
+ },
+ {
+  "_id": "iot:w9:2023-11-28",
+  "asset_id": "w9",
+  "timestamp": "2023-11-28T00:00:00",
+  "rpt_number": 12,
+  "capacity_ah": 4.3548641204834
+ },
+ {
+  "_id": "iot:w9:2024-01-08",
+  "asset_id": "w9",
+  "timestamp": "2024-01-08T00:00:00",
+  "rpt_number": 13,
+  "capacity_ah": 4.34400033950806
+ },
+ {
+  "_id": "iot:w9:2024-02-03",
+  "asset_id": "w9",
+  "timestamp": "2024-02-03T00:00:00",
+  "rpt_number": 14,
+  "capacity_ah": 4.33900499343872
+ },
+ {
+  "_id": "iot:w9:2024-04-09",
+  "asset_id": "w9",
+  "timestamp": "2024-04-09T00:00:00",
+  "rpt_number": 15,
+  "capacity_ah": 4.32850456237793
+ },
+ {
+  "_id": "iot:w9:2024-08-01",
+  "asset_id": "w9",
+  "timestamp": "2024-08-01T00:00:00",
+  "rpt_number": 16,
+  "capacity_ah": 4.33187198638916
+ }
+]
